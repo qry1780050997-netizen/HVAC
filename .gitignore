@@ -1,0 +1,11 @@
+.vs/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.playwright-cli/
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+*.log
